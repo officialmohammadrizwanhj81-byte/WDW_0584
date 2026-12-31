@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.nav-head{
+    color: white;
+    background-color: black;
+    padding: 10px;
+    width: 100vw;
+    display: flex;
+    justify-content: space-between;
+}
+
+.shop-title{
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.menu-items{
+    margin-right: 10px;
+    margin-left: 10px;
+    height: 100%;
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+}
+
+.menu-items .option{
+    padding: 8px;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    font-size: 19px;
+}
+
+.user-items{
+    height: 100%;
+    padding: 8px;
+    font-size: 20px;
+    margin: 5px;
+}
+
+.cart-icon{
+    fill: white;
+    height: 20px;
+    width: 20px;
+}
+
+.cart-menu{
+    display: inline-flex;
+    padding: 2px;
+    margin: 5px;
+    justify-content: center;
+    align-items: center;
+}
+
+.mobile-menu{
+    width: 40px;
+    fill: white;
+    height: 40px;
+    display: none;
+}
+
+.mobile-menu-iteams{
+    display: none;
+    position: relative;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 8px;
+    background-color: black;
+}
+
+.mobile-menu-iteams .option{
+    text-decoration:none ;
+    border-bottom: 1px solid gray;
+    color: white;
+    margin: 5px;
+    font-size: 20px;
+}
+
+.nav-head:has(.mobile-menu:hover) + .mobile-menu-iteams, .mobile-menu-iteams:hover{
+ 
+    display: flex;
+}
+
+@media (width <= 600px){
+
+    .menu-items{
+        display: none;
+    }
+
+    .mobile-menu{
+        display: flex;
+    }
+
+}
